@@ -1,0 +1,12 @@
+BUILD_DIR=build_nrf52840
+BOARD=adafruit_feather_nrf52840/nrf52840
+
+
+PORT=/dev/ttyUSB_ESP32S3_2
+#PORT=/dev/ttyUSB_ESPPROG_01
+OVERLAY=boards/remote_nrf52840.overlay
+
+SYSBUILD=--sysbuild
+EXTRACONF=boards/nrf.conf
+
+include common.mk
